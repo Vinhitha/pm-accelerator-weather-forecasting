@@ -1,0 +1,139 @@
+{
+  "total_forecasting_samples": 104421,
+  "train_samples": 73008,
+  "val_samples": 15680,
+  "test_samples": 15733,
+  "train_date_range": [
+    "2024-05-29",
+    "2025-06-14"
+  ],
+  "val_date_range": [
+    "2025-06-15",
+    "2025-09-03"
+  ],
+  "test_date_range": [
+    "2025-09-04",
+    "2025-11-23"
+  ],
+  "ensemble_weights": {
+    "Ridge Regression": 0.1092,
+    "Random Forest": 0.0105,
+    "XGBoost": 0.2394,
+    "LightGBM": 0.2271,
+    "MLP Neural Network": 0.4052
+  },
+  "ensemble_intercept": 0.0558,
+  "metrics_table": [
+    {
+      "Model": "Stacked Ensemble",
+      "MAE": 1.5191,
+      "RMSE": 2.1209,
+      "R2": 0.9325,
+      "RMSE_Skill_vs_Persistence_Pct": 12.81
+    },
+    {
+      "Model": "LightGBM",
+      "MAE": 1.5104,
+      "RMSE": 2.1215,
+      "R2": 0.9325,
+      "RMSE_Skill_vs_Persistence_Pct": 12.79
+    },
+    {
+      "Model": "XGBoost",
+      "MAE": 1.5126,
+      "RMSE": 2.1282,
+      "R2": 0.932,
+      "RMSE_Skill_vs_Persistence_Pct": 12.51
+    },
+    {
+      "Model": "MLP Neural Network",
+      "MAE": 1.5517,
+      "RMSE": 2.1673,
+      "R2": 0.9295,
+      "RMSE_Skill_vs_Persistence_Pct": 10.9
+    },
+    {
+      "Model": "Random Forest",
+      "MAE": 1.5472,
+      "RMSE": 2.181,
+      "R2": 0.9286,
+      "RMSE_Skill_vs_Persistence_Pct": 10.34
+    },
+    {
+      "Model": "Ridge Regression",
+      "MAE": 1.5831,
+      "RMSE": 2.2127,
+      "R2": 0.9265,
+      "RMSE_Skill_vs_Persistence_Pct": 9.03
+    },
+    {
+      "Model": "Persistence Baseline",
+      "MAE": 1.683,
+      "RMSE": 2.4325,
+      "R2": 0.9112,
+      "RMSE_Skill_vs_Persistence_Pct": 0.0
+    }
+  ],
+  "top_10_features_by_shap": [
+    {
+      "feature": "feels_like_celsius",
+      "lgbm_gain_share": 0.4887,
+      "permutation_rmse_importance": 2.0016,
+      "mean_abs_shap": 2.9732
+    },
+    {
+      "feature": "temperature_celsius",
+      "lgbm_gain_share": 0.3594,
+      "permutation_rmse_importance": 2.4911,
+      "mean_abs_shap": 2.1837
+    },
+    {
+      "feature": "temp_roll_mean_14",
+      "lgbm_gain_share": 0.0346,
+      "permutation_rmse_importance": 0.9032,
+      "mean_abs_shap": 1.0547
+    },
+    {
+      "feature": "temp_roll_mean_3",
+      "lgbm_gain_share": 0.0843,
+      "permutation_rmse_importance": 0.2369,
+      "mean_abs_shap": 0.6042
+    },
+    {
+      "feature": "humidity",
+      "lgbm_gain_share": 0.0013,
+      "permutation_rmse_importance": 0.1069,
+      "mean_abs_shap": 0.2975
+    },
+    {
+      "feature": "latitude",
+      "lgbm_gain_share": 0.0022,
+      "permutation_rmse_importance": 0.1697,
+      "mean_abs_shap": 0.2174
+    },
+    {
+      "feature": "pressure_mb",
+      "lgbm_gain_share": 0.0021,
+      "permutation_rmse_importance": 0.0247,
+      "mean_abs_shap": 0.1991
+    },
+    {
+      "feature": "temp_roll_mean_7",
+      "lgbm_gain_share": 0.0069,
+      "permutation_rmse_importance": 0.0361,
+      "mean_abs_shap": 0.1539
+    },
+    {
+      "feature": "sin_doy",
+      "lgbm_gain_share": 0.0023,
+      "permutation_rmse_importance": 0.0086,
+      "mean_abs_shap": 0.1427
+    },
+    {
+      "feature": "precip_mm",
+      "lgbm_gain_share": 0.0005,
+      "permutation_rmse_importance": 0.0257,
+      "mean_abs_shap": 0.1171
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Model,MAE,RMSE,R2,RMSE_Skill_vs_Persistence_Pct
+Stacked Ensemble,1.5191,2.1209,0.9325,12.81
+LightGBM,1.5104,2.1215,0.9325,12.79
+XGBoost,1.5126,2.1282,0.932,12.51
+MLP Neural Network,1.5517,2.1673,0.9295,10.9
+Random Forest,1.5472,2.181,0.9286,10.34
+Ridge Regression,1.5831,2.2127,0.9265,9.03
+Persistence Baseline,1.683,2.4325,0.9112,0.0

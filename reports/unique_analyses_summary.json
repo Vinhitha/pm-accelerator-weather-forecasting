@@ -1,0 +1,273 @@
+{
+  "climate_analysis": {
+    "climate_zone_summary": {
+      "Polar / Subpolar": {
+        "mean_temp_c": 11.195,
+        "std_temp_c": 8.239,
+        "mean_humidity": 73.156,
+        "mean_precip_mm": 0.103
+      },
+      "Subtropical": {
+        "mean_temp_c": 25.357,
+        "std_temp_c": 9.305,
+        "mean_humidity": 48.946,
+        "mean_precip_mm": 0.075
+      },
+      "Temperate": {
+        "mean_temp_c": 17.42,
+        "std_temp_c": 10.129,
+        "mean_humidity": 60.245,
+        "mean_precip_mm": 0.086
+      },
+      "Tropical": {
+        "mean_temp_c": 25.802,
+        "std_temp_c": 4.815,
+        "mean_humidity": 71.947,
+        "mean_precip_mm": 0.197
+      }
+    }
+  },
+  "environmental_impact": {
+    "aq_weather_correlations": {
+      "Temp (\u00b0C)": {
+        "CO": -0.032,
+        "Ozone (O3)": 0.267,
+        "NO2": -0.161,
+        "SO2": -0.056,
+        "PM2.5": 0.045,
+        "PM10": 0.115,
+        "US EPA Index": 0.081
+      },
+      "Humidity (%)": {
+        "CO": -0.041,
+        "Ozone (O3)": -0.429,
+        "NO2": -0.083,
+        "SO2": -0.158,
+        "PM2.5": -0.191,
+        "PM10": -0.231,
+        "US EPA Index": -0.255
+      },
+      "Wind (kph)": {
+        "CO": -0.143,
+        "Ozone (O3)": 0.123,
+        "NO2": -0.16,
+        "SO2": -0.106,
+        "PM2.5": -0.053,
+        "PM10": 0.077,
+        "US EPA Index": -0.086
+      },
+      "Pressure (mb)": {
+        "CO": 0.007,
+        "Ozone (O3)": -0.175,
+        "NO2": 0.076,
+        "SO2": 0.043,
+        "PM2.5": -0.004,
+        "PM10": -0.04,
+        "US EPA Index": 0.004
+      },
+      "Precip (mm)": {
+        "CO": 0.011,
+        "Ozone (O3)": -0.072,
+        "NO2": -0.029,
+        "SO2": -0.033,
+        "PM2.5": -0.05,
+        "PM10": -0.043,
+        "US EPA Index": -0.071
+      },
+      "Visibility (km)": {
+        "CO": -0.085,
+        "Ozone (O3)": -0.018,
+        "NO2": -0.079,
+        "SO2": -0.074,
+        "PM2.5": -0.119,
+        "PM10": -0.055,
+        "US EPA Index": -0.132
+      },
+      "UV Index": {
+        "CO": -0.069,
+        "Ozone (O3)": 0.343,
+        "NO2": -0.124,
+        "SO2": -0.031,
+        "PM2.5": 0.032,
+        "PM10": 0.114,
+        "US EPA Index": 0.059
+      }
+    },
+    "wind_quartile_pollutants": [
+      {
+        "wind_quartile": "Q1 (Calm)",
+        "mean_pm25": 28.552,
+        "mean_no2": 19.681
+      },
+      {
+        "wind_quartile": "Q2 (Light)",
+        "mean_pm25": 25.146,
+        "mean_no2": 17.516
+      },
+      {
+        "wind_quartile": "Q3 (Moderate)",
+        "mean_pm25": 24.704,
+        "mean_no2": 15.738
+      },
+      {
+        "wind_quartile": "Q4 (Windy)",
+        "mean_pm25": 22.404,
+        "mean_no2": 9.093
+      }
+    ]
+  },
+  "feature_importance_summary": [
+    {
+      "feature": "feels_like_celsius",
+      "lgbm_gain_share": 0.4887,
+      "permutation_rmse_importance": 2.0016,
+      "mean_abs_shap": 2.9732
+    },
+    {
+      "feature": "temperature_celsius",
+      "lgbm_gain_share": 0.3594,
+      "permutation_rmse_importance": 2.4911,
+      "mean_abs_shap": 2.1837
+    },
+    {
+      "feature": "temp_roll_mean_14",
+      "lgbm_gain_share": 0.0346,
+      "permutation_rmse_importance": 0.9032,
+      "mean_abs_shap": 1.0547
+    },
+    {
+      "feature": "temp_roll_mean_3",
+      "lgbm_gain_share": 0.0843,
+      "permutation_rmse_importance": 0.2369,
+      "mean_abs_shap": 0.6042
+    },
+    {
+      "feature": "humidity",
+      "lgbm_gain_share": 0.0013,
+      "permutation_rmse_importance": 0.1069,
+      "mean_abs_shap": 0.2975
+    },
+    {
+      "feature": "latitude",
+      "lgbm_gain_share": 0.0022,
+      "permutation_rmse_importance": 0.1697,
+      "mean_abs_shap": 0.2174
+    },
+    {
+      "feature": "pressure_mb",
+      "lgbm_gain_share": 0.0021,
+      "permutation_rmse_importance": 0.0247,
+      "mean_abs_shap": 0.1991
+    },
+    {
+      "feature": "temp_roll_mean_7",
+      "lgbm_gain_share": 0.0069,
+      "permutation_rmse_importance": 0.0361,
+      "mean_abs_shap": 0.1539
+    },
+    {
+      "feature": "sin_doy",
+      "lgbm_gain_share": 0.0023,
+      "permutation_rmse_importance": 0.0086,
+      "mean_abs_shap": 0.1427
+    },
+    {
+      "feature": "precip_mm",
+      "lgbm_gain_share": 0.0005,
+      "permutation_rmse_importance": 0.0257,
+      "mean_abs_shap": 0.1171
+    }
+  ],
+  "spatial_analysis": {
+    "unique_cities_mapped": 453,
+    "abs_latitude_vs_mean_temp_corr": -0.4835
+  },
+  "geographical_patterns": {
+    "continent_summary": {
+      "Africa": {
+        "countries": 54,
+        "cities": 60,
+        "mean_temp": 26.04,
+        "min_temp": 3.4,
+        "max_temp": 47.1,
+        "mean_humidity": 59.71,
+        "mean_precip": 0.12,
+        "mean_pm25": 25.16
+      },
+      "Asia": {
+        "countries": 52,
+        "cities": 64,
+        "mean_temp": 25.77,
+        "min_temp": -24.9,
+        "max_temp": 49.2,
+        "mean_humidity": 51.32,
+        "mean_precip": 0.17,
+        "mean_pm25": 42.48
+      },
+      "Oceania": {
+        "countries": 14,
+        "cities": 19,
+        "mean_temp": 24.4,
+        "min_temp": -3.7,
+        "max_temp": 32.1,
+        "mean_humidity": 83.11,
+        "mean_precip": 0.28,
+        "mean_pm25": 7.2
+      },
+      "North America": {
+        "countries": 25,
+        "cities": 31,
+        "mean_temp": 22.44,
+        "min_temp": -21.8,
+        "max_temp": 35.3,
+        "mean_humidity": 84.41,
+        "mean_precip": 0.13,
+        "mean_pm25": 14.82
+      },
+      "South America": {
+        "countries": 15,
+        "cities": 22,
+        "mean_temp": 19.13,
+        "min_temp": -1.7,
+        "max_temp": 33.3,
+        "mean_humidity": 82.59,
+        "mean_precip": 0.14,
+        "mean_pm25": 25.26
+      },
+      "Europe": {
+        "countries": 52,
+        "cities": 60,
+        "mean_temp": 15.81,
+        "min_temp": -13.0,
+        "max_temp": 41.4,
+        "mean_humidity": 65.75,
+        "mean_precip": 0.1,
+        "mean_pm25": 17.14
+      }
+    },
+    "top_10_warmest_countries": {
+      "Qatar": 34.33,
+      "United Arab Emirates": 34.14,
+      "Kuwait": 34.01,
+      "Saudi Arabia": 33.61,
+      "Djibouti": 32.73,
+      "Oman": 32.5,
+      "Iraq": 32.09,
+      "Bahrain": 31.89,
+      "India": 31.49,
+      "Bangladesh": 31.37
+    },
+    "top_10_highest_pm25_countries": {
+      "Chile": 180.74,
+      "Saudi Arabia": 141.52,
+      "China": 137.56,
+      "India": 110.49,
+      "Kuwait": 99.45,
+      "Indonesia": 93.91,
+      "Mauritania": 71.97,
+      "Bahrain": 71.24,
+      "Bangladesh": 69.43,
+      "Malaysia": 68.75
+    }
+  }
+}

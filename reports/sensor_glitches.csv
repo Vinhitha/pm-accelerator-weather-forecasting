@@ -1,0 +1,9 @@
+country,location_name,last_updated,temperature_celsius,wind_kph,gust_kph,pressure_mb,air_quality_Carbon_Monoxide,air_quality_Sulphur_dioxide,air_quality_PM10,had_sensor_glitch,had_negative_aq
+Burundi,Bujumbura,2024-05-21 16:45,30.0,258.8,266.0,1013.0,317.1,0.3,11.2,True,False
+Antigua and Barbuda,Saint John's,2024-06-11 10:00,30.3,16.9,38.4,1017.0,-9999.0,0.4,12.1,False,True
+Ethiopia,Addis Ababa,2024-06-21 16:30,22.3,272.2,279.4,1025.0,303.8,1.2,112.3,True,False
+Burundi,Bujumbura,2024-06-23 15:45,22.5,2963.2,2970.4,1014.0,277.0,0.2,7.2,True,False
+Kiribati,Tarawa,2024-07-17 00:45,28.6,19.1,25.7,1008.0,223.6,-9999.0,0.9,False,True
+Honduras,Tegucigalpa,2025-01-28 05:00,19.1,10.4,18.3,3006.0,329.3,1.48,8.14,True,False
+Iran,Tehran,2025-02-09 14:00,2.1,8.3,9.5,3000.0,3146.85,56.61,52.725,True,False
+Saudi Arabia,Riyadh,2025-02-25 13:00,10.1,21.6,24.8,1027.0,432.9,28.675,-1848.15,False,True

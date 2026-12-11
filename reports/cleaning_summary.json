@@ -1,0 +1,48 @@
+{
+  "raw_rows": 108353,
+  "raw_cols": 41,
+  "raw_missing_total": 0,
+  "raw_exact_duplicates": 0,
+  "same_day_duplicates_removed": 245,
+  "clean_rows": 108108,
+  "clean_cols": 58,
+  "date_min": "2024-05-16 07:15:00",
+  "date_max": "2025-11-24 20:15:00",
+  "unique_dates": 557,
+  "unique_countries": 211,
+  "unique_locations": 254,
+  "redundant_imperial_cols_dropped": [
+    "temperature_fahrenheit",
+    "feels_like_fahrenheit",
+    "wind_mph",
+    "gust_mph",
+    "pressure_in",
+    "precip_in",
+    "visibility_miles"
+  ],
+  "physical_glitch_counts": {
+    "wind_kph": 3,
+    "gust_kph": 1,
+    "pressure_mb": 2
+  },
+  "negative_aq_counts": {
+    "air_quality_Carbon_Monoxide": 1,
+    "air_quality_Sulphur_dioxide": 1,
+    "air_quality_PM10": 1
+  },
+  "total_flagged_glitch_rows": 8,
+  "continent_counts": {
+    "Africa": 28315,
+    "Asia": 27055,
+    "Europe": 26228,
+    "North America": 11590,
+    "South America": 7742,
+    "Oceania": 7178
+  },
+  "climate_zone_counts": {
+    "Tropical": 53688,
+    "Temperate": 33964,
+    "Subtropical": 16000,
+    "Polar / Subpolar": 4456
+  }
+}

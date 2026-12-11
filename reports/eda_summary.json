@@ -1,0 +1,97 @@
+{
+  "basic_eda": {
+    "temperature_stats": {
+      "mean": 22.501,
+      "median": 24.4,
+      "std": 8.908,
+      "min": -24.9,
+      "max": 49.2
+    },
+    "precipitation_stats": {
+      "dry_observation_pct": 66.39,
+      "mean_all_mm": 0.1405,
+      "mean_rainy_mm": 0.418,
+      "max_mm": 42.24
+    },
+    "top_10_conditions": {
+      "Partly Cloudy": 39176,
+      "Sunny": 33028,
+      "Patchy Rain Nearby": 8995,
+      "Overcast": 5362,
+      "Clear": 4787,
+      "Mist": 3600,
+      "Light Rain": 3316,
+      "Light Rain Shower": 2574,
+      "Cloudy": 1124,
+      "Fog": 1086
+    }
+  },
+  "anomaly_detection": {
+    "iqr_outlier_counts": {
+      "temperature_celsius": 2429,
+      "wind_kph": 1708,
+      "pressure_mb": 3279,
+      "precip_mm": 20391,
+      "humidity": 0,
+      "visibility_km": 21219,
+      "air_quality_PM2.5": 9189,
+      "air_quality_Carbon_Monoxide": 9787
+    },
+    "isolation_forest_contamination": 0.01,
+    "total_anomalies": 1082,
+    "anomaly_rate_by_continent_pct": {
+      "Africa": 0.053,
+      "North America": 0.311,
+      "Europe": 0.496,
+      "Oceania": 0.641,
+      "South America": 2.054,
+      "Asia": 2.573
+    },
+    "top_anomaly_countries": {
+      "Indonesia": 246,
+      "Chile": 150,
+      "China": 92,
+      "Iran": 63,
+      "India": 49,
+      "Kuwait": 49,
+      "Malaysia": 47,
+      "Iceland": 34,
+      "Mongolia": 33,
+      "Vietnam": 17
+    },
+    "anomaly_means_vs_normal": {
+      "temperature_celsius": {
+        "normal_mean": 22.547,
+        "anomaly_mean": 17.92
+      },
+      "wind_kph": {
+        "normal_mean": 13.064,
+        "anomaly_mean": 14.876
+      },
+      "pressure_mb": {
+        "normal_mean": 1014.041,
+        "anomaly_mean": 1011.106
+      },
+      "precip_mm": {
+        "normal_mean": 0.127,
+        "anomaly_mean": 1.438
+      },
+      "humidity": {
+        "normal_mean": 64.868,
+        "anomaly_mean": 69.706
+      },
+      "visibility_km": {
+        "normal_mean": 9.637,
+        "anomaly_mean": 7.158
+      },
+      "air_quality_PM2.5": {
+        "normal_mean": 23.605,
+        "anomaly_mean": 188.608
+      },
+      "air_quality_Carbon_Monoxide": {
+        "normal_mean": 455.44,
+        "anomaly_mean": 4774.312
+      }
+    }
+  }
+}
